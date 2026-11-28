@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealVerdict — Black Friday deals, checked and graded</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <h1><a href="#/">DealVerdict</a></h1>
+  <p class="tagline">Black Friday &amp; Cyber Monday deals, found and checked one by one — each with its store, both prices, and an honest verdict on whether it is really a deal.</p>
+  <p id="stats" class="stats"></p>
+</header>
+
+<section id="controls" class="controls" aria-label="Search and filters">
+  <label>Search <input id="q" type="search" placeholder="Try “headphones” or “OLED”"></label>
+  <label>Category <select id="category"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>At least <select id="min-discount">
+    <option value="0">Any discount</option>
+    <option value="25">25% off</option>
+    <option value="40">40% off</option>
+    <option value="50">50% off</option>
+  </select></label>
+  <label>Verdict <select id="verdict">
+    <option value="">Any verdict</option>
+    <option value="new-low">New low</option>
+    <option value="strong">Strong deal</option>
+    <option value="good">Good deal</option>
+    <option value="modest">Modest discount</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="value">Best value first</option>
+    <option value="percent">Biggest % off</option>
+    <option value="saving">Biggest $ saving</option>
+    <option value="price-asc">Price, low to high</option>
+    <option value="price-desc">Price, high to low</option>
+  </select></label>
+</section>
+
+<main id="app"></main>
+
+<footer class="site-foot">
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this board was read on Saturday, November 28, 2026, at the store's own product page or in a
+  deals roundup that names the store and the price — The Shortcut's store-by-store Black Friday list and
+  PC Guide's live deals blog. The source and the check time are printed on every card, and the discount is
+  always computed from the two prices shown, so the maths can be checked at a glance. Prices move fast on
+  Black Friday weekend: follow a card's store link to confirm the price is still live before you buy.</p>
+  <p>Verdicts are this board's own read of the evidence on the card: a “New low” is a price a tracker recorded
+  as the lowest yet, a “Modest discount” is a real cut that is small next to the weekend's best, and both are
+  labelled as plainly as the half-price deals.</p>
+</footer>
+</body>
+</html>
